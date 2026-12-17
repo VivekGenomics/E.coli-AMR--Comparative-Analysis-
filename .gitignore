@@ -1,1 +1,8 @@
 data/raw_genomes/
+
+# Unnecessary generated QUAST files
+quality_control/quast_results/*/icarus.html
+quality_control/quast_results/*/icarus_viewers/
+quality_control/quast_results/*/report.html
+quality_control/quast_results/*/report.tex
+quality_control/quast_results/*/transposed_report.*
