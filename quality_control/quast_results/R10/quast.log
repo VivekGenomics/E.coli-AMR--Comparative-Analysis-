@@ -1,0 +1,54 @@
+/home/vivek/bioinformatics/software/quast-5.3.0/quast.py data/raw_genomes/R10.fna -o quality_control/quast_results/R10
+
+Version: 5.3.0, c3eb988a
+
+System information:
+  OS: Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43 (linux_64)
+  Python version: 3.14.4
+  CPUs number: 24
+
+Started: 2026-12-09 18:15:13
+
+Logging to /home/vivek/bioinformatics/Ecoli_AMR_Project/quality_control/quast_results/R10/quast.log
+NOTICE: Maximum number of threads is set to 6 (use --threads option to set it manually)
+
+CWD: /home/vivek/bioinformatics/Ecoli_AMR_Project
+Main parameters: 
+  MODE: default, threads: 6, min contig length: 500, min alignment length: 65, min alignment IDY: 95.0, \
+  ambiguity: one, min local misassembly length: 200, min extensive misassembly length: 1000
+
+WARNING: Can't draw plots: python-matplotlib is missing or corrupted.
+
+Contigs:
+  Pre-processing...
+  data/raw_genomes/R10.fna ==> R10
+
+2026-12-09 18:15:13
+Running Basic statistics processor...
+  Contig files: 
+    R10
+  Calculating N50 and L50...
+    R10, N50 = 5128182, L50 = 1, auN = 4996812.2, Total length = 5266854, GC % = 50.79, # N's per 100 kbp =  0.00
+Done.
+
+NOTICE: Genes are not predicted by default. Use --gene-finding or --glimmer option to enable it.
+
+2026-12-09 18:15:13
+Creating large visual summaries...
+This may take a while: press Ctrl-C to skip this step..
+  1 of 1: Creating Icarus viewers...
+Done
+
+2026-12-09 18:15:13
+RESULTS:
+  Text versions of total report are saved to /home/vivek/bioinformatics/Ecoli_AMR_Project/quality_control/quast_results/R10/report.txt, report.tsv, and report.tex
+  Text versions of transposed total report are saved to /home/vivek/bioinformatics/Ecoli_AMR_Project/quality_control/quast_results/R10/transposed_report.txt, transposed_report.tsv, and transposed_report.tex
+  HTML version (interactive tables and plots) is saved to /home/vivek/bioinformatics/Ecoli_AMR_Project/quality_control/quast_results/R10/report.html
+  Icarus (contig browser) is saved to /home/vivek/bioinformatics/Ecoli_AMR_Project/quality_control/quast_results/R10/icarus.html
+  Log is saved to /home/vivek/bioinformatics/Ecoli_AMR_Project/quality_control/quast_results/R10/quast.log
+
+Finished: 2026-12-09 18:15:13
+Elapsed time: 0:00:00.214767
+NOTICEs: 2; WARNINGs: 2; non-fatal ERRORs: 0
+
+Thank you for using QUAST!

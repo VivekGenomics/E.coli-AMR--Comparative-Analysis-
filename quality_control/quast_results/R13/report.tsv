@@ -1,0 +1,23 @@
+Assembly	R13
+# contigs (>= 0 bp)	2
+# contigs (>= 1000 bp)	2
+# contigs (>= 5000 bp)	2
+# contigs (>= 10000 bp)	2
+# contigs (>= 25000 bp)	2
+# contigs (>= 50000 bp)	2
+Total length (>= 0 bp)	5308215
+Total length (>= 1000 bp)	5308215
+Total length (>= 5000 bp)	5308215
+Total length (>= 10000 bp)	5308215
+Total length (>= 25000 bp)	5308215
+Total length (>= 50000 bp)	5308215
+# contigs	2
+Largest contig	5120420
+Total length	5308215
+GC (%)	50.80
+N50	5120420
+N90	5120420
+auN	4945912.7
+L50	1
+L90	1
+# N's per 100 kbp	0.00

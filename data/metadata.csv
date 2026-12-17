@@ -1,0 +1,11 @@
+Sample_ID,Clinical_group,Assembly_accession,BioSample,Strain,Organism,Assembly_level,BioProject
+R2,RUTI,GCA_030708055.1,SAMN31158863,R2,Escherichia coli,Complete genome,PRJNA887339
+R7,RUTI,GCA_030707975.1,SAMN31158867,R7,Escherichia coli,Complete genome,PRJNA887339
+R10,RUTI,GCA_030707915.1,SAMN31158870,R10,Escherichia coli,Complete genome,PRJNA887339
+R11,RUTI,GCA_030707895.1,SAMN31158871,R11,Escherichia coli,Complete genome,PRJNA887339
+R13,RUTI,GCA_030707855.1,SAMN31158873,R13,Escherichia coli,Complete genome,PRJNA887339
+S2,SUTI,GCA_030708335.1,SAMN31158875,S2,Escherichia coli,Complete genome,PRJNA887339
+S3,SUTI,GCA_030708315.1,SAMN31158876,S3,Escherichia coli,Complete genome,PRJNA887339
+S4,SUTI,GCA_030708295.1,SAMN31158877,S4,Escherichia coli,Complete genome,PRJNA887339
+S6,SUTI,GCA_030708255.1,SAMN31158879,S6,Escherichia coli,Complete genome,PRJNA887339
+S12,SUTI,GCA_030708175.1,SAMN31158883,S12,Escherichia coli,Complete genome,PRJNA887339

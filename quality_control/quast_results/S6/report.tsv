@@ -1,0 +1,23 @@
+Assembly	S6
+# contigs (>= 0 bp)	3
+# contigs (>= 1000 bp)	3
+# contigs (>= 5000 bp)	3
+# contigs (>= 10000 bp)	3
+# contigs (>= 25000 bp)	3
+# contigs (>= 50000 bp)	3
+Total length (>= 0 bp)	5564723
+Total length (>= 1000 bp)	5564723
+Total length (>= 5000 bp)	5564723
+Total length (>= 10000 bp)	5564723
+Total length (>= 25000 bp)	5564723
+Total length (>= 50000 bp)	5564723
+# contigs	3
+Largest contig	5332681
+Total length	5564723
+GC (%)	50.68
+N50	5332681
+N90	5332681
+auN	5115354.8
+L50	1
+L90	1
+# N's per 100 kbp	0.00
