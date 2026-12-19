@@ -90,7 +90,7 @@ The same AMRFinderPlus version, database release and screening approach were use
 
 ### 5. Visualisation
 - A gene presence/absence heatmap was generated.
-- A bar chart showing confirmed acquired AMR-associated gene counts per isolate was generated.
+- A bar chart showing confirmed acquired AMR-associated element counts per isolate was generated.
 
 ## Key Results
 
@@ -107,6 +107,8 @@ A total of 159 AMRFinderPlus records were obtained across the ten genomes:
 | **Total** | **159** |
 
 The acquired AMR-associated category contained 18 distinct elements.
+Of the 18 distinct acquired AMR-associated elements identified, 16 had confirmed detections. The remaining two elements, blaTEM and catB3, were detected only partially and were therefore excluded from confirmed gene-frequency and per-isolate count analyses.
+
 
 ### Acquired AMR-associated gene profiles
 
